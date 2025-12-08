@@ -10,6 +10,7 @@ import time
 st.set_page_config(page_title="NBA Player Stats Analyzer", page_icon="🏀", layout="wide")
 st.title("StatScope")
 
+
 # --- Player Input ---
 player_name = st.text_input("Enter player name (e.g., Stephen Curry):")
 
