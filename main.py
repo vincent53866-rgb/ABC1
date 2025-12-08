@@ -7,8 +7,8 @@ import altair as alt
 import time
 
 # --- Streamlit Page Setup ---
-st.set_page_config(page_title="NBA Player Stats Analyzer", page_icon="🏀", layout="wide")
-st.title("StatScope")
+st.set_page_config(page_title="StatScope", page_icon="🏀", layout="wide")
+st.title("🏀 StatScope")
 
 
 # --- Player Input ---
